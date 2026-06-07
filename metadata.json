@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Kalkulator Runcit Pelancong 2",
+  "description": "Kalkulator mesra pelancong yang menakar mata wang asing ke dalam bentuk harga barangan runcit harian untuk memudahkan pemahaman kuasa beli di luar negara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
